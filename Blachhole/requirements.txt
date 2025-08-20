@@ -1,0 +1,4 @@
+
+numpy
+matplotlib
+Pillow  # seulement si tu veux exporter le GIF
